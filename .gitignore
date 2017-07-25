@@ -1,2 +1,4 @@
 *.gem
 .pryrc.local
+config.bat
+node_modules
